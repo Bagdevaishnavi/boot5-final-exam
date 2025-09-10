@@ -1,0 +1,24 @@
+/* header start  */
+header nav ul li .nav-link {
+    font-size: 18px;
+    padding: 10px 12px;
+    margin: 0 10px;
+    color: black;
+    font-weight: 600;
+}
+header nav ul li .nav-link:hover{
+    color: darkgoldenrod;
+}
+/* header end  */
+footer .fotter-content input {
+    height: 40px;
+    outline: none;
+    border-bottom: 2px solid gray;
+}
+footer .contect-us ul li a{
+    text-decoration: none;
+    color: gray;
+}
+footer .contect-us ul li a:hover {
+    color: darkgoldenrod;
+}
